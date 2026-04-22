@@ -1,0 +1,63 @@
+body {
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  background: #f5f5f5;
+}
+
+/* main container */
+.container {
+  width: 320px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* input and button */
+input {
+  padding: 10px;
+  width: 65%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* list */
+ul {
+  margin-top: 15px;
+  padding: 0;
+}
+
+/* each task */
+li {
+  list-style: none;
+  padding: 10px;
+  margin-top: 8px;
+  background: #fafafa;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  cursor: pointer;
+  text-align: left;
+}
+
+/* completed */
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
